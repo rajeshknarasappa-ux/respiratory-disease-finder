@@ -1,0 +1,18 @@
+# Virtual environments & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Backups & archives
+biology _abl/
+*.zip
+
+# Unrelated / stray files
+BankTech_Analytics_Project_Defense_Guide.pdf
+BankTech_Defense_Guide.html
+“code

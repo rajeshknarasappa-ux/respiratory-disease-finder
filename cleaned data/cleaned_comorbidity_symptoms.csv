@@ -1,0 +1,26 @@
+Condition,Symptom_1,Symptom_2,Symptom_3,Symptom_4,Symptom_5,Symptom_6,Symptom_7,Symptom_8,Reference_DOI
+Hypertension,,Headache,Dizziness,Blurred vision,Shortness of breath,Chest discomfort,Nosebleeds,,10.1016/j.acvd.2026.04.005
+Coronary artery disease,Chest pain,Shortness of breath,Fatigue,Sweating,Nausea,Dizziness,Pain spreading to arm/jaw,,10.1016/j.jacc.2019.08.075
+Heart failure,Shortness of breath,Leg/ankle swelling,Persistent cough,Difficulty breathing when lying down,Reduced exercise tolerance,Rapid heartbeat,Sudden weight gain,,10.1097/JCN.0b013e31829b675e
+Cardiac arrhythmias,Palpitations,Irregular heartbeat,Dizziness,Fainting,Shortness of breath,Chest discomfort,Fatigue,,10.1007/s12013-015-0626-4
+Atrial fibrillation,Irregular heartbeat,Palpitations,Fatigue,Shortness of breath,Dizziness,Weakness,Reduced exercise tolerance,,10.1097/JCN.0000000000000421
+Pulmonary hypertension,Shortness of breath,Fatigue,Chest pain,Dizziness,Fainting,Leg/ankle swelling,Palpitations,Bluish lips/skin,10.1016/j.chest.2018.11.030
+Pulmonary embolism,Sudden shortness of breath,Chest pain,Rapid heartbeat,Rapid breathing,Coughing,Coughing up blood,Dizziness,Fainting,10.1001/jama.2022.16815
+Type 2 diabetes mellitus,Increased thirst,Frequent urination,Fatigue,Blurred vision,Slow wound healing,Recurrent infections,Increased hunger,Tingling/numbness,10.1001/jama.2025.5956
+Obesity,Breathlessness,Excessive sweating,Snoring,Joint pain,Reduced exercise tolerance,Difficulty sleeping,Back pain,,10.1097/MCP.0000000000000754
+Dyslipidemia,,Chest pain,Leg pain during walking,Xanthomas,Xanthelasma,,,,10.7759/cureus.56255
+Chronic kidney disease,,Fatigue,Leg/ankle swelling,Nausea,Itching,Changes in urination,Loss of appetite,Muscle cramps,10.1177/0193945918808766
+GERD,Heartburn,Acid regurgitation,Sour taste,Chest discomfort,Difficulty swallowing,Chronic cough,Hoarseness,Sore throat,10.1001/jama.2020.21360
+Osteoporosis,,Back pain,Loss of height,Stooped posture,Bone fractures,Reduced mobility,,,10.1016/j.ecl.2022.10.009
+Osteoarthritis,Joint pain,Joint stiffness,Joint swelling,Tenderness,Reduced range of motion,Difficulty walking,Joint clicking/grating,,10.1016/j.semarthrit.2017.10.016
+Anxiety,Excessive worry,Restlessness,Rapid heartbeat,Sweating,Shortness of breath,Trembling,Sleep disturbance,,10.1001/jama.2022.22744
+Depression,Persistent sadness,Loss of interest,Fatigue,Sleep disturbance,Appetite changes,Difficulty concentrating,Feelings of worthlessness,,10.1378/chest.08-0342
+Obstructive sleep apnea,Loud snoring,Breathing pauses during sleep,Gasping/choking during sleep,Daytime sleepiness,Morning headache,Poor concentration,Dry mouth on waking,Irritability,10.1001/jama.2020.3514
+Asthma,Wheezing,Shortness of breath,Chest tightness,Cough,Nighttime/early-morning symptoms,Difficulty speaking during severe attacks,Rapid breathing,,10.1001/jama.2017.8372
+Asthma–COPD overlap,Breathlessness,Wheezing,Chronic cough,Sputum production,Chest tightness,Recurrent exacerbations,Reduced exercise tolerance,Frequent respiratory infections,10.1056/NEJMra1411863
+Bronchiectasis,Chronic cough,Excessive sputum,Purulent sputum,Shortness of breath,Recurrent chest infections,Coughing up blood,Chest discomfort,,10.1146/annurev-pathol-012615-044344
+Emphysema,Progressive shortness of breath,Chronic cough,Wheezing,Chest tightness,Reduced exercise tolerance,Unintentional weight loss,Barrel-shaped chest,,10.1016/j.clinimag.2020.04.018
+Chronic bronchitis,Persistent productive cough,Excessive mucus,Shortness of breath,Wheezing,Frequent respiratory infections,Chest discomfort,Bluish lips/skin,,10.1378/chest.14-2240
+Interstitial lung disease / pulmonary fibrosis,Progressive shortness of breath,Persistent dry cough,Fatigue,Reduced exercise tolerance,Rapid breathing,Clubbing of fingers,Chest discomfort,,10.1001/jama.2024.3669
+Chronic rhinosinusitis,Nasal congestion,Nasal discharge,Postnasal drip,Facial pain/pressure,Reduced sense of smell,Headache,Facial tenderness,Bad breath,10.1007/s11882-024-01184-4
+Lung cancer,Persistent cough,Coughing up blood,Chest pain,Shortness of breath,Unexplained weight loss,Hoarseness,Loss of appetite,Persistent fatigue,10.1378/chest.07-1358

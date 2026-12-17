@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aegis AI - Comprehensive Respiratory Disease Specialist (82 Conditions)</title>
+    <!-- Premium Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="glow-bg">
+        <div class="glow-orb orb-1"></div>
+        <div class="glow-orb orb-2"></div>
+        <div class="glow-orb orb-3"></div>
+    </div>
+
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="logo">
+                <i class="fa-solid fa-lungs logo-icon"></i>
+                <div class="logo-text">
+                    <span class="logo-title">AEGIS</span>
+                    <span class="logo-sub">PULMONARY AI ENGINE</span>
+                </div>
+            </div>
+            <div class="header-status">
+                <span class="status-dot"></span>
+                <span class="status-label">Engine Online â€” 82 Respiratory Diseases Scope</span>
+            </div>
+        </header>
+
+        <main class="app-content">
+            <!-- Left Panel: Symptoms Selection -->
+            <section class="panel symptoms-panel" id="symptoms-section">
+                <div class="panel-header">
+                    <i class="fa-solid fa-stethoscope panel-icon"></i>
+                    <h2>Symptom Assessment</h2>
+                    <p class="panel-desc">Select respiratory symptoms you are experiencing. Aegis AI will analyze them across 82 respiratory disease profiles and compute real-time match probabilities.</p>
+                </div>
+
+                <!-- Search Box -->
+                <div class="search-container">
+                    <i class="fa-solid fa-magnifying-glass search-icon"></i>
+                    <input type="text" id="symptom-search" placeholder="Type to search symptoms (e.g. cough, wheezing, dyspnea)..." autocomplete="off">
+                    <div id="search-suggestions" class="search-suggestions hidden"></div>
+                </div>
+
+                <!-- Selected Symptoms Tags -->
+                <div class="selected-container">
+                    <div class="selected-header">
+                        <h3>Selected Symptoms</h3>
+                        <button id="clear-all-btn" class="text-btn hidden">Clear All</button>
+                    </div>
+                    <div id="selected-tags" class="tags-container">
+                        <p class="empty-placeholder-text">No symptoms selected. Click below or search to add.</p>
+                    </div>
+                </div>
+
+                <!-- Quick Select Symptoms -->
+                <div class="quick-select">
+                    <h3>Common Respiratory Symptoms</h3>
+                    <div class="quick-tags-container">
+                        <button class="quick-tag" data-symptom="cough"><i class="fa-solid fa-wind"></i> Cough</button>
+                        <button class="quick-tag" data-symptom="shortness of breath"><i class="fa-solid fa-lungs"></i> Shortness of Breath</button>
+                        <button class="quick-tag" data-symptom="wheezing"><i class="fa-solid fa-waveform-lines"></i> Wheezing</button>
+                        <button class="quick-tag" data-symptom="chest pain"><i class="fa-solid fa-heart-pulse"></i> Chest Pain</button>
+                        <button class="quick-tag" data-symptom="chest tightness"><i class="fa-solid fa-compress"></i> Chest Tightness</button>
+                        <button class="quick-tag" data-symptom="fever"><i class="fa-solid fa-fire"></i> Fever</button>
+                        <button class="quick-tag" data-symptom="mucus or sputum"><i class="fa-solid fa-droplet"></i> Mucus / Sputum</button>
+                        <button class="quick-tag" data-symptom="sore throat"><i class="fa-solid fa-stethoscope"></i> Sore Throat</button>
+                        <button class="quick-tag" data-symptom="runny nose"><i class="fa-solid fa-head-side-cough"></i> Runny Nose</button>
+                    </div>
+                </div>
+
+                <!-- Categorized Symptoms -->
+                <div class="symptom-categories">
+                    <h3>Browse by Clinical Domain</h3>
+                    
+                    <!-- Accordion Category 1: Lower Respiratory -->
+                    <div class="category-accordion">
+                        <div class="accordion-header" onclick="toggleAccordion('cat-lower')">
+                            <span><i class="fa-solid fa-lungs"></i> Lower Respiratory & Pulmonary</span>
+                            <i class="fa-solid fa-chevron-down arrow"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="cat-lower">
+                            <div class="category-grid" id="grid-lower"></div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Category 2: Upper Respiratory -->
+                    <div class="category-accordion">
+                        <div class="accordion-header" onclick="toggleAccordion('cat-upper')">
+                            <span><i class="fa-solid fa-head-side-cough"></i> Upper Respiratory & Throat/ENT</span>
+                            <i class="fa-solid fa-chevron-down arrow"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="cat-upper">
+                            <div class="category-grid" id="grid-upper"></div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Category 3: Systemic -->
+                    <div class="category-accordion">
+                        <div class="accordion-header" onclick="toggleAccordion('cat-systemic')">
+                            <span><i class="fa-solid fa-temperature-arrow-up"></i> Systemic & Constitutional</span>
+                            <i class="fa-solid fa-chevron-down arrow"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="cat-systemic">
+                            <div class="category-grid" id="grid-systemic"></div>
+                        </div>
+                    </div>
+
+                    <!-- Accordion Category 4: Critical & Secondary -->
+                    <div class="category-accordion">
+                        <div class="accordion-header" onclick="toggleAccordion('cat-secondary')">
+                            <span><i class="fa-solid fa-shield-virus"></i> Critical Signs & Associated</span>
+                            <i class="fa-solid fa-chevron-down arrow"></i>
+                        </div>
+                        <div class="accordion-content hidden" id="cat-secondary">
+                            <div class="category-grid" id="grid-secondary"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Right Panel: Results & Details -->
+            <section class="results-container">
+                <!-- Top Section: Diagnosis Output -->
+                <div class="panel diagnosis-panel" id="diagnosis-section">
+                    <div class="panel-header flex-header">
+                        <div>
+                            <i class="fa-solid fa-microchip-ai panel-icon ai-icon"></i>
+                            <h2>Diagnostic Analysis</h2>
+                            <p class="panel-desc">Bayesian probabilistic inference across 82 respiratory disease profiles.</p>
+                        </div>
+                        <div id="confidence-badge" class="confidence-badge hidden">High Confidence</div>
+                    </div>
+
+                    <!-- Welcome / Idle state -->
+                    <div id="state-idle" class="diagnosis-state">
+                        <div class="idle-illustration">
+                            <div class="glowing-circle">
+                                <i class="fa-solid fa-lungs"></i>
+                            </div>
+                        </div>
+                        <h3>Awaiting Symptoms</h3>
+                        <p>Please select one or more respiratory symptoms on the left. Aegis AI will analyze them against 82 distinct respiratory disease profiles and compute real-time match probabilities.</p>
+                    </div>
+
+                    <!-- Loading State -->
+                    <div id="state-loading" class="diagnosis-state hidden">
+                        <div class="loader-circle">
+                            <div class="loader-inner"></div>
+                            <i class="fa-solid fa-network-wired"></i>
+                        </div>
+                        <h3 id="loader-status">Running Inference...</h3>
+                        <p>Processing Bernoulli probability matrices and correlation indicators across 82 disease profiles.</p>
+                    </div>
+
+                    <!-- Results State -->
+                    <div id="state-results" class="diagnosis-state hidden">
+                        <div id="predictions-list" class="predictions-list">
+                            <!-- JS will inject predicted disease rows here -->
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Bottom Section: Detailed Clinical Insights -->
+                <div class="panel details-panel hidden" id="details-section">
+                    <!-- Navigation Tabs -->
+                    <div class="tabs-header">
+                        <button class="tab-btn active"><i class="fa-solid fa-file-medical"></i> Clinical Insights</button>
+                    </div>
+
+                    <div class="tabs-content">
+                        <!-- Tab 1: Clinical Insights -->
+                        <div id="tab-insights" class="tab-pane active">
+                            <div class="insights-layout">
+                                <div class="insights-main">
+                                    <h3 id="detail-disease-name">Pneumonia</h3>
+                                    <!-- Official Cleaned Glossary Definition Box -->
+                                    <div id="detail-glossary-box" class="glossary-callout-box">
+                                        <div class="glossary-callout-header">
+                                            <i class="fa-solid fa-book-medical"></i>
+                                            <span class="glossary-callout-title">Official Medical Definition (Glossary)</span>
+                                        </div>
+                                        <p id="detail-glossary-def" class="glossary-callout-text">Infection that causes the lungs to fill with fluid or pus.</p>
+                                    </div>
+                                    <p id="detail-disease-desc" class="disease-description">An infection that inflames the air sacs in one or both lungs, which may fill with fluid or pus.</p>
+                                    
+                                    <div class="symptom-match-box">
+                                        <h4>Characteristic Symptoms</h4>
+                                        <div id="detail-typical-symptoms" class="badge-container">
+                                            <!-- Badges will be injected here -->
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="clinical-care-box">
+                                        <h4>Pulmonary Care & Advisory Recommendations</h4>
+                                        <p id="detail-disease-care">Rest, hydration, and consultation with a physician.</p>
+                                    </div>
+                                </div>
+                                <div class="insights-sidebar">
+                                    <div class="red-flag-card">
+                                        <h4><i class="fa-solid fa-triangle-exclamation"></i> Emergency Warning Signs</h4>
+                                        <p class="red-flag-desc">Seek immediate emergency medical attention if you experience:</p>
+                                        <ul id="detail-disease-warnings">
+                                            <li>Severe difficulty breathing or SpOâ‚‚ &lt; 92%</li>
+                                            <li>Persistent chest pain or cyanosis</li>
+                                            <li>Confusion or mental changes</li>
+                                            <li>Coughing up fresh blood</li>
+                                        </ul>
+                                    </div>
+                                </div>
+                            </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="app-footer">
+            <p><i class="fa-solid fa-shield-halved"></i> <strong>Medical Disclaimer:</strong> Aegis AI is a respiratory disease analysis tool for clinical education and research covering 50 respiratory conditions. Predictions are derived from a Bernoulli Naive Bayes model trained on multi-source respiratory symptom data. This tool does NOT constitute medical advice, diagnosis, or treatment. Always consult a qualified pulmonologist or healthcare professional for any respiratory symptoms.</p>
+        </footer>
+    </div>
+
+    <!-- Scripts -->
+    <script src="model.js"></script>
+    <script src="app.js"></script>
+</body>
+</html>
+

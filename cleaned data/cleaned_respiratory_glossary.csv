@@ -1,0 +1,99 @@
+Type,Term,Definition
+Disease,Acute sinusitis,Sudden infection or swelling in the spaces around the nose.
+Disease,Acute pharyngitis,Sudden sore throat caused by infection.
+Disease,Acute tonsillitis,Swelling and infection of the two small glands at the back of the throat.
+Disease,Acute laryngitis and tracheitis,Infection or swelling of the voice box and breathing tube.
+Disease,Acute obstructive laryngitis and epiglottitis,Swelling in the throat that makes breathing difficult.
+Disease,Influenza,"Flu that causes fever, cough, body pain and weakness."
+Disease,Viral pneumonia,Lung infection caused by a virus.
+Disease,Bacterial pneumonia,"Lung infection caused by bacteria, making breathing difficult."
+Disease,Infectious pneumonia,Lung infection caused by harmful germs.
+Disease,Pneumonia,Infection that causes the lungs to fill with fluid or pus.
+Disease,Acute bronchitis,"Short-term swelling of the breathing tubes, causing cough."
+Disease,Acute bronchiolitis,"Infection of the tiny breathing tubes in the lungs, mainly affecting babies."
+Disease,Acute lower respiratory infection,Sudden infection in the lungs or lower breathing tubes.
+Disease,Vasomotor and allergic rhinitis,"Frequent sneezing, runny nose or blocked nose due to allergies or other triggers."
+Disease,"Chronic rhinitis, nasopharyngitis and pharyngitis","Long-lasting problems like a runny nose, blocked nose and sore throat."
+Disease,Chronic sinusitis,Long-lasting swelling and blockage in the spaces around the nose.
+Disease,Nasal polyp,"Soft, painless growth inside the nose that can block breathing."
+Disease,Chronic diseases of tonsils and adenoids,Repeated or long-lasting swelling and infection of the tonsils and adenoids.
+Disease,Peritonsillar abscess,Collection of pus near the tonsils that causes severe throat pain.
+Disease,Chronic laryngitis and laryngotracheitis,Long-lasting swelling of the voice box and breathing tube.
+Disease,Bronchitis,Swelling of the breathing tubes that causes coughing and mucus.
+Disease,Chronic bronchitis,Long-term cough with mucus due to swollen breathing tubes.
+Disease,Emphysema,"Damage to the air sacs in the lungs, making it hard to breathe."
+Disease,COPD,Long-term lung disease that makes breathing difficult.
+Disease,Asthma,"A condition where breathing tubes become narrow, causing wheezing and difficulty breathing."
+Disease,Status asthmaticus,A very severe asthma attack that does not improve with usual treatment.
+Disease,Bronchiectasis,"Permanent damage and widening of breathing tubes, causing repeated infections and mucus."
+Disease,Pneumoconiosis,Lung damage caused by breathing in dust over many years.
+Disease,Airway disease due to specific organic dust,"Breathing problems caused by inhaling dust from plants, animals or other organic materials."
+Disease,Hypersensitivity pneumonitis,Lung swelling caused by an allergic reaction to substances breathed in.
+Disease,"Respiratory conditions due to inhalation of chemicals, gases, fumes and vapours",Lung problems caused by breathing in harmful chemicals or gases.
+Disease,Pneumonitis due to solids and liquids,"Lung swelling caused by accidentally breathing in food, liquid or other materials."
+Disease,Respiratory conditions due to other external agents,Breathing problems caused by harmful substances from outside the body.
+Disease,Adult respiratory distress syndrome,A serious condition where the lungs cannot provide enough oxygen to the body.
+Disease,Pulmonary oedema,"Fluid collects inside the lungs, making breathing difficult."
+Disease,Pulmonary eosinophilia,A lung condition where certain white blood cells build up and cause swelling.
+Disease,Abscess of lung and mediastinum,A pocket of pus forms in the lung or central chest area.
+Disease,Pyothorax,Pus collects in the space between the lungs and chest wall.
+Disease,"Pleural effusion, not elsewhere classified","Extra fluid collects around the lungs, making breathing difficult."
+Disease,Pleural effusion in conditions classified elsewhere,Fluid collects around the lungs because of another disease.
+Disease,Pleural plaque,Thick patches develop on the thin covering around the lungs.
+Disease,Pneumothorax,"Air leaks into the space around the lung, causing it to collapse."
+Disease,Postprocedural respiratory disorders,Breathing problems that develop after surgery or a medical procedure.
+Disease,Respiratory failure,The lungs cannot supply enough oxygen or remove enough carbon dioxide from the body.
+Disease,Acute Upper Respiratory Infection (Acute URI),"Sudden infection of the nose, throat or upper breathing passages."
+Disease,Acute Bronchitis,"Sudden infection or swelling of the breathing tubes, causing cough."
+Disease,Community-Acquired Pneumonia (CAP),Lung infection caught outside a hospital.
+Disease,Respiratory Failure (warning signs),Signs that show a person may be struggling to breathe properly.
+Disease,Acute asthma exacerbation,Sudden worsening of asthma symptoms.
+Disease,Severe acute asthma,A serious asthma attack that causes major breathing difficulty.
+Disease,Life-threatening asthma exacerbation,An extremely serious asthma attack that can put a person's life at risk.
+Disease,Heart failure,"The heart cannot pump blood properly, which can cause fluid buildup in the lungs."
+Disease,Pneumonia / Lower respiratory tract infection (LRTI),Infection affecting the lungs or lower breathing passages.
+Disease,Pulmonary embolism,A blood clot blocks a blood vessel in the lungs.
+Disease,Acute asthma,"Sudden asthma symptoms such as wheezing, coughing and breathlessness."
+Disease,Acute exacerbation of COPD (AECOPD),Sudden worsening of breathing problems in a person with COPD.
+Disease,Acute exacerbation of COPD,"A sudden increase in coughing, mucus or breathing difficulty due to COPD."
+Disease,Severe exacerbation of COPD,A serious worsening of COPD symptoms that may require urgent treatment.
+Disease,COPD exacerbation with red-flag features,Worsening COPD with dangerous symptoms that need immediate medical attention.
+Disease,Acute respiratory infection (general presentation),Sudden infection affecting any part of the breathing system.
+Disease,Acute upper respiratory infection (respiratory catarrh),"Common cold-like infection causing a runny nose, sneezing and mucus buildup."
+Disease,Community-acquired pneumonia (CAP),Lung infection that develops outside a hospital.
+Symptom,Wheezing,"a whistling sound during breathing caused by narrowed, inflamed airways"
+Symptom,Fatigue,tiredness from disrupted sleep and the extra effort needed to breathe
+Symptom,Chronic cough,long-term cough from ongoing airway irritation and inflammation
+Symptom,Sore throat,throat inflammation from viral infection of the upper respiratory tract
+Symptom,Clubbing,enlargement of fingertips/nails linked to chronic low blood oxygen
+Symptom,Lightheadedness,reduced oxygen delivery can cause dizziness or faintness
+Symptom,Nasal congestion,swelling of nasal tissues blocking airflow
+Symptom,Postnasal drip,"mucus draining down the throat, causing throat irritation or cough"
+Symptom,Facial pressure,"a feeling of fullness/pain from inflamed, swollen sinus cavities"
+Symptom,Thick nasal discharge,mucus buildup from sinus inflammation or infection
+Symptom,Reduced smell,"impaired sense of smell from blocked, inflamed nasal passages"
+Symptom,Hoarse voice,a raspy or weak voice from inflamed vocal cords
+Symptom,Swollen lymph nodes,enlarged glands in the neck as the immune system responds to infection
+Symptom,Swollen tonsils,"enlarged, often red or white-coated tonsils from infection"
+Symptom,Drooling,difficulty swallowing saliva due to severe throat swelling
+Symptom,Barking cough,"a distinctive, seal-like cough from swelling of the upper airway (larynx/trachea)"
+Symptom,Whooping sound,"a sharp inhale sound after coughing fits, from a narrowed airway"
+Symptom,Diarrhea,"having loose, watery bowel movements three or more times a day"
+Symptom,Frothy sputum,a bubbly or foamy mucus coughed up from the lungs that often signals excess fluid
+Symptom,Reduced exercise tolerance,inability to sustain activity as lung capacity declines
+Symptom,Pale skin,an unusual loss of color or lightness in your skin
+Symptom,Neck extension,the movement of bending your neck backward so that your face looks up toward the sky or ceiling.
+Symptom,Rash,an area of small red spots that appear on your skin
+Symptom,abdominal pain,belly pain
+Symptom,Reduced voice projection,speaking less loudly or with less vocal strength
+Symptom,Witnessed breathing pauses,someone notices that a person stops breathing for a short
+Symptom,Night choking,having difficulty breathing while sleeping at night
+Symptom,Palpitations,Feeling your heart beating unusually fast or hard.
+Symptom,Fine lung crackles,tiny crackling sound heard in the lungs during breathing
+Symptom,Hypoxemia,having low level of oxygen in the blood
+Symptom,Exertional hypoxemia,oxygen level in blood becomes low during physical activity or excercise
+Symptom,Bibasilar fine crackles,tiny crackling sound heard at the lower parts of both lungs when breathing
+Symptom,Sputum,mucus that comes out when a person coughs
+Symptom,Persistent cough,cough that lasts more than 8 weeks
+Symptom,Orthopnea,abnormal reduction in breathing efficiency when lying flat
+Symptom,Inspiratory stridor,"harsh,high pitched sound heard during inhalation"
